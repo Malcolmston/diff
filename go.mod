@@ -1,3 +1,3 @@
-module github.com/malcolmston/diff
+module goported.com/diff
 
 go 1.24.7
